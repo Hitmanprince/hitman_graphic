@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelPerfect | Graphic Design Services</title>
+    <style>
+        /* 1. SIMPLE STYLING (CSS) */
+        :root {
+            --primary: #2563eb; /* Blue */
+            --dark: #1e293b;
+            --light: #f8fafc;
+        }
+        body { font-family: sans-serif; margin: 0; padding: 0; background: var(--light); color: var(--dark); }
+        
+        /* Navigation */
+        nav { background: white; padding: 1rem; box-shadow: 0 2px 4px rgba(0,0,0,0.1); display: flex; justify-content: space-between; align-items: center; }
+        nav h1 { margin: 0; font-size: 1.5rem; color: var(--primary); }
+        nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; }
+        nav a { text-decoration: none; color: var(--dark); font-weight: bold; cursor: pointer; }
+        nav a:hover { color: var(--primary); }
+
+        /* Hero Section */
+        header { text-align: center; padding: 50px 20px; background: white; }
+        header h2 { font-size: 2.5rem; margin-bottom: 10px; }
+        header p { color: #666; max-width: 600px; margin: 0 auto; }
+
+        /* Portfolio Grid */
+        section { padding: 40px 20px; max-width: 1000px; margin: 0 auto; }
+        h3 { border-bottom: 3px solid var(--primary); display: inline-block; margin-bottom: 30px; }
+        
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.1); transition: transform 0.2s; }
+        .card:hover { transform: translateY(-5px); }
+        .card img { width: 100%; height: 200px; object-fit: cover; background: #ddd; }
+        .card-info { padding: 15px; }
+        .card-info h4 { margin: 0 0 10px 0; }
+        
+        /* Pricing & Payment Buttons */
+        .price-btn { 
+            display: block; width: 100%; padding: 10px; margin-top: 10px; 
+            background: var(--primary); color: white; border: none; 
+            border-radius: 5px; cursor: pointer; text-align: center; text-decoration: none;
+        }
+        .price-btn:hover { background: #1d4ed8; }
+
+        /* Contact Form */
+        form { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); max-width: 500px; margin: 0 auto; }
+        input, textarea { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button[type="submit"] { background: var(--dark); color: white; padding: 12px 20px; border: none; cursor: pointer; width: 100%; border-radius: 4px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>PixelPerfect</h1>
+        <ul>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h2>Elevate Your Brand</h2>
+        <p>Professional graphic design services for businesses of all sizes. Logos, branding, and marketing materials.</p>
+    </header>
+
+    <section id="portfolio">
+        <h3>My Work</h3>
+        <div class="gallery">
+            <div class="card">
+                <img src="https://placehold.co/600x400/2563eb/white?text=Logo+Design" alt="Logo Design">
+                <div class="card-info">
+                    <h4>Tech Startup Identity</h4>
+                    <p>Complete branding package.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://placehold.co/600x400/1e293b/white?text=Social+Media" alt="Social Media">
+                <div class="card-info">
+                    <h4>Social Media Kit</h4>
+                    <p>Instagram & LinkedIn templates.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://placehold.co/600x400/e11d48/white?text=Packaging" alt="Packaging">
+                <div class="card-info">
+                    <h4>Product Packaging</h4>
+                    <p>Box design for retail.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <h3>Services & Pricing</h3>
+        <div class="gallery">
+            
+            <div class="card">
+                <div class="card-info" style="text-align: center;">
+                    <h4>Logo Design</h4>
+                    <p style="font-size: 1.5rem; font-weight: bold;">$150</p>
+                    <p>3 Concepts, Source Files</p>
+                    <a href="#" onclick="alert('You would link this to your Stripe Payment URL')" class="price-btn">Purchase Now</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-info" style="text-align: center;">
+                    <h4>Brand Package</h4>
+                    <p style="font-size: 1.5rem; font-weight: bold;">$400</p>
+                    <p>Logo, Business Card, Letterhead</p>
+                    <a href="#" onclick="alert('You would link this to your Stripe Payment URL')" class="price-btn">Purchase Now</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-info" style="text-align: center;">
+                    <h4>Hourly Retainer</h4>
+                    <p style="font-size: 1.5rem; font-weight: bold;">$50/hr</p>
+                    <p>Ad-hoc design work</p>
+                    <a href="#" onclick="alert('You would link this to your Stripe Payment URL')" class="price-btn">Purchase Now</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+        <h3 style="display:block; text-align:center;">Start a Project</h3>
+        <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+            <label>Name</label>
+            <input type="text" name="name" placeholder="Your Name" required>
+            
+            <label>Email</label>
+            <input type="email" name="email" placeholder="your@email.com" required>
+            
+            <label>Project Details</label>
+            <textarea name="message" rows="5" placeholder="Tell me about your design needs..." required></textarea>
+            
+            <button type="submit">Send Request</button>
+        </form>
+    </section>
+
+    <footer style="text-align: center; padding: 20px; color: #666; font-size: 0.9rem;">
+        &copy; 2024 PixelPerfect Design. All rights reserved.
+    </footer>
+
+</body>
+</html> 
